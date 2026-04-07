@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Agam Travel</title>
+
+    <!-- Bootstrap -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar navbar-expand-lg sticky-top shadow-sm">
+    <div class="container">
+        <a class="navbar-brand fw-bold text-warning" href="#home">Agam Travel</a>
+
+        <button class="navbar-toggler bg-light" type="button" data-bs-toggle="collapse" data-bs-target="#nav">
+            ☰
+        </button>
+
+        <div class="collapse navbar-collapse" id="nav">
+            <ul class="navbar-nav ms-auto">
+                <li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
+                <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+                <li class="nav-item"><a class="nav-link" href="#services">Services</a></li>
+                <li class="nav-item"><a class="nav-link" href="#fleet">Fleet</a></li>
+                <li class="nav-item"><a class="nav-link" href="#booking">Booking</a></li>
+                <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+            </ul>
+        </div>
+    </div>
+</nav>
+
+<!-- HERO -->
+<section id="home" class="hero text-center">
+    <div class="container">
+      <h1 style="background: linear-gradient(45deg, #2f00ff, #beb41f); color: black; font-weight: 900; font-size: 42px; padding: 15px 30px; display: inline-block; border-radius: 10px; box-shadow: 0 4px 10px rgba(0,0,0,0.3);">
+    Agam Travel Cab Services
+</h1>
+       <p style="color: rgb(33, 147, 155); font-weight: 600;">
+    Safe & Reliable Travel Across Punjab
+</p>
+        <a href="#booking" class="btn btn-primary me-2">Book Now</a>
+        <a href="#fleet" class="btn btn-outline-secondary">View Fleet</a>
+    </div>
+</section>
+
+<!-- CAROUSEL -->
+<section class="pt-4 pb-4">
+    <div class="container">
+        <div id="carousel" class="carousel slide" data-bs-ride="carousel">
+
+            <div class="carousel-inner rounded">
+                <div class="carousel-item active">
+                    <img src="https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=1200&q=80" class="d-block w-100" alt="Travel">
+                </div>
+
+                <div class="carousel-item">
+                    <img src="https://images.unsplash.com/photo-1529070538774-1843cb3265df?auto=format&fit=crop&w=1200&q=80" class="d-block w-100" alt="Airport">
+                </div>
+
+                <div class="carousel-item">
+                    <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=1200&q=80" class="d-block w-100" alt="Road trip">
+                </div>
+            </div>
+
+            <button class="carousel-control-prev" type="button" data-bs-target="#carousel" data-bs-slide="prev">
+                <span class="carousel-control-prev-icon"></span>
+            </button>
+
+            <button class="carousel-control-next" type="button" data-bs-target="#carousel" data-bs-slide="next">
+                <span class="carousel-control-next-icon"></span>
+            </button>
+
+        </div>
+    </div>
+</section>
+
+<!-- ABOUT -->
+<section id="about" class="about-section py-5">
+  <div class="container">
+    <div class="row align-items-center">
+
+      <!-- TEXT -->
+      <div class="col-md-6">
+        <h2>About Agam Travel</h2>
+        <p>
+          Agam Travel Cab Services is a trusted transportation service based in Chandigarh, offering reliable and comfortable travel across Punjab and beyond. 
+        </p>
+        <p>
+          We provide a wide range of vehicles including Swift, Sedan, Innova, SUVs, and Vans to meet every travel need — whether it is a local ride, airport pickup, or outstation trip.
+        </p>
+        <p>
+          Our goal is to deliver safe, affordable, and on-time cab services with a smooth booking experience for our customers.
+        </p>
+
+        <a href="booking.html" class="btn btn-primary mt-3">Book Your Ride</a>
+      </div>
+
+      <!-- IMAGE -->
+      <div class="col-md-6">
+        <img src="https://images.unsplash.com/photo-1502877338535-766e1452684a?auto=format&fit=crop&w=900&q=80" class="img-fluid rounded shadow" alt="Cab service">
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- SERVICES -->
+<section id="services">
+    <div class="container">
+        <h2 class="text-center mb-4">Our Services</h2>
+
+        <div class="row">
+
+            <div class="col-md-4 mb-3">
+                <div class="card h-100 shadow-sm">
+                    <img src="https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=900&q=80" class="card-img-top" alt="Local Rides" style="width:100%; height:220px; object-fit:cover;">
+                    <div class="card-body text-center">
+                        <h5>Local Rides</h5>
+                        <p>Comfortable rides within Chandigarh and nearby areas.</p>
+                        <a href="#booking" class="btn btn-primary">Book Now</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-4 mb-3">
+                <div class="card h-100 shadow-sm">
+                    <img src="https://images.unsplash.com/photo-1436491865332-7a61a109cc05?auto=format&fit=crop&w=900&q=80" class="card-img-top" alt="Airport Pickup" style="width:100%; height:220px; object-fit:cover;">
+                    <div class="card-body text-center">
+                        <h5>Airport Pickup</h5>
+                        <p>On-time pickup and drop services with flight tracking.</p>
+                        <a href="#booking" class="btn btn-primary">Book Now</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-4 mb-3">
+                <div class="card h-100 shadow-sm">
+                    <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=900&q=80" class="card-img-top" alt="Outstation Trips" style="width:100%; height:220px; object-fit:cover;">
+                    <div class="card-body text-center">
+                        <h5>Outstation Trips</h5>
+                        <p>Reliable travel services across Punjab and beyond.</p>
+                        <a href="#booking" class="btn btn-primary">Book Now</a>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<!-- FLEET -->
+<section id="fleet" class="py-5 bg-light">
+  <div class="container">
+    <h2 class="text-center mb-5" style="color: #00133b; font-weight: bold;">
+    Our Fleet
+</h2>
+    <div class="row g-4">
+
+      <!-- Swift -->
+      <div class="col-md-4">
+        <div class="card h-100">
+          <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS-v3jmweYze-A6fpdohip8s-yUjTPeGYDQpA&s" class="card-img-top" alt="Swift">
+          <div class="card-body text-center">
+            <h5 class="card-title">Swift</h5>
+            <p>Perfect for local rides</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Innova -->
+      <div class="col-md-4">
+        <div class="card h-100">
+          <img src="https://stimg.cardekho.com/images/carexteriorimages/930x620/Toyota/Innova-Crysta/9608/1755846139274/front-left-side-47.jpg" class="card-img-top" alt="Innova">
+          <div class="card-body text-center">
+            <h5 class="card-title">Innova</h5>
+            <p>Best for family trips</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Van -->
+      <div class="col-md-4">
+        <div class="card h-100">
+          <img src="https://content.homenetiol.com/640x480/9e854c122fc943cf903172aa862b62d4.jpg" class="card-img-top" alt="Van">
+          <div class="card-body text-center">
+            <h5 class="card-title">Van</h5>
+            <p>Spacious for groups</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Sedan -->
+      <div class="col-md-4">
+        <div class="card h-100">
+          <img src="https://hips.hearstapps.com/hmg-prod/images/2025-toyota-camry-xse-awd-vs-2024-honda-accord-sport-hybrid-102-673b8094b2198.jpg?crop=0.540xw:0.458xh;0.348xw,0.415xh&resize=700:*" class="card-img-top" alt="Sedan">
+          <div class="card-body text-center">
+            <h5 class="card-title">Sedan</h5>
+            <p>Comfortable for daily travel</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- SUV -->
+      <div class="col-md-4">
+        <div class="card h-100">
+          <img src="https://kbb.com/m/62ffc222bef2da01/OG-2025-chevrolet-tahoe-rst-front-left-3qtr-jpg.jpg" class="card-img-top" alt="SUV">
+          <div class="card-body text-center">
+            <h5 class="card-title">SUV</h5>
+            <p>Powerful for long routes</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Luxury -->
+      <div class="col-md-4">
+        <div class="card h-100">
+          <img src="https://www.deccanchronicle.com/h-upload/2024/09/27/1500x900_1846065-1.webp" class="card-img-top" alt="Luxury car">
+          <div class="card-body text-center">
+            <h5 class="card-title">Luxury</h5>
+            <p>Premium travel experience</p>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+<!-- FAQ -->
+<section>
+    <div class="container">
+        <h2 class="text-center">FAQ</h2>
+
+        <div class="accordion" id="faq">
+
+            <div class="accordion-item">
+                <button class="accordion-button" data-bs-toggle="collapse" data-bs-target="#q1">
+                    Do you travel outside Punjab?
+                </button>
+                <div id="q1" class="accordion-collapse collapse show">
+                    <div class="accordion-body">Yes, we provide all India travel.</div>
+                </div>
+            </div>
+
+            <div class="accordion-item">
+                <button class="accordion-button collapsed" data-bs-toggle="collapse" data-bs-target="#q2">
+                    How to book?
+                </button>
+                <div id="q2" class="accordion-collapse collapse">
+                    <div class="accordion-body">Use booking form or call us.</div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<!-- BOOKING -->
+<section id="booking">
+    <div class="container text-center">
+        <h2>Book Your Ride</h2>
+        <a href="booking.html" class="btn btn-primary">Go to Booking Page</a>
+    </div>
+</section>
+
+<!-- FOOTER -->
+<footer id="contact" class="text-center">
+    <div class="container">
+        <h4>Contact</h4>
+        <p>Phone: +91 9874042404</p>
+        <p>Email: agamtravel@gmail.com</p>
+        <p>© 2026 Agam Travel</p>
+    </div>
+</footer>
+
+<!-- JS -->
+<script src="script.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
